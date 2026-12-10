@@ -17,6 +17,8 @@
 
     <RunAOTCompilation>false</RunAOTCompilation>
     <EnableLLVM>false</EnableLLVM>
+    <!-- Mono arm64 JIT asserts (mini-arm64.c:6036) on some method; run via interpreter instead -->
+    <UseInterpreter>true</UseInterpreter>
 
     <!-- Disable Fast Deployment for Debug builds -->
     <EmbedAssembliesIntoApk>true</EmbedAssembliesIntoApk>
